@@ -1,4 +1,4 @@
-# FastAPI P3
+# FastAPI - JWT - Imagekit 
 
 A FastAPI application with JWT authentication, file upload capabilities, and ImageKit.io integration.
 
@@ -159,5 +159,7 @@ The application uses:
 
 
 
-## Contributing
-
+## For Inquery
+Feel Free to Contact
+musmannadeem92@gmail.com
++92 306 591 8097
